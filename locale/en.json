@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "RocksVPN update notifier",
+    "description": "Watches the Windows RocksVPN client for version changes and shows a popup inside DeepSeek Harness.",
+    "detail": "Records the current version as a baseline on first run, then checks rocksvpn.exe every 60 seconds. When ProductVersion changes, a global popup appears until acknowledged. State and acknowledgement travel over a local HTTP route between Host and page; no external requests are made."
+  }
+}

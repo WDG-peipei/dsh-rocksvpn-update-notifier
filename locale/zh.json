@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "小火箭更新提醒",
+    "description": "检测 Windows 端小火箭（RocksVPN）版本变化，在 DSH 页面中弹窗提醒。",
+    "detail": "首次记录当前版本作为基线；之后每分钟检查安装目录中的 rocksvpn.exe，发现 ProductVersion 变化时显示全局弹窗，直到点击“我知道了”。状态与确认通过本机 HTTP 路由在 Host 与页面间传递，不发送任何外部请求。"
+  }
+}
